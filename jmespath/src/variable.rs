@@ -68,7 +68,6 @@ impl Eq for Variable {}
 ///
 /// Based on http://stackoverflow.com/a/4915891
 fn float_eq(a: f64, b: f64) -> bool {
-    use std::f64;
     let abs_a = a.abs();
     let abs_b = b.abs();
     let diff = (a - b).abs();

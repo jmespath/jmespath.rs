@@ -41,8 +41,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Install Rust stable
-        uses: dtolnay/rust-toolchain@stable
+      - name: Install Rust 1.100.1
+        uses: dtolnay/rust-toolchain@1.100.1
         with:
           components: clippy
 
